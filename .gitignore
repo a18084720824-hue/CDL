@@ -6,3 +6,23 @@
 !/scripts
 !/.coze
 !/.gitignore
+
+# 3. 追踪项目文档和 GitHub 配置
+!/.github
+!/README.md
+
+# 4. 追踪项目目录
+!/agents
+!/docs
+!/src
+!/tests
+
+# 5. 追踪项目文件
+!/.env.example
+!/docker-compose.yml
+!/Makefile
+
+# 6. 排除敏感文件和会话数据
+agents/*/sessions/
+agents/*/agent/
+.env
