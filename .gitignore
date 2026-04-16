@@ -6,3 +6,7 @@
 !/scripts
 !/.coze
 !/.gitignore
+
+# 3. 追踪项目文档和 GitHub 配置
+!/.github
+!/README.md
